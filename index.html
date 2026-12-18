@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Job Bot">
+  <title>Job Bot</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="bar">
+    <button id="back" class="iconbtn" type="button" aria-label="Back" hidden></button>
+    <div class="bar-text">
+      <h1 id="title">Matches</h1>
+      <button id="status" class="status" type="button"></button>
+    </div>
+    <button id="act" class="iconbtn" type="button" aria-label="Refresh"></button>
+  </header>
+  <main id="main"></main>
+  <div id="actionbar" hidden></div>
+  <nav id="nav" aria-label="Sections"></nav>
+  <div id="snack" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
